@@ -1,6 +1,6 @@
-# Rapport qualité — 2026-12-03
+# Rapport qualité — 2026-12-04
 
-- ETF traités : 45/42 · erreurs : 0 · alertes : 9
+- ETF traités : 45/42 · erreurs : 0 · alertes : 0
 - Fenêtre commune (tous les ETF traités disponibles) : à partir de 2008-05
 
 ## Détail par ETF
@@ -95,23 +95,23 @@
 
 ### TLT — iShares 20+ Year Treasury Bond
 - Source : yfinance · couverture 2002-08 → 2026-11 (292 mois)
-- ⚠️ TLT : 1 mois révisé(s) par rapport à la version précédente : 2026-10 (+5.22% → +5.64%)
+- ✅ aucun problème détecté
 
 ### IEF — iShares 7-10 Year Treasury Bond
 - Source : yfinance · couverture 2002-08 → 2026-11 (292 mois)
-- ⚠️ IEF : 1 mois révisé(s) par rapport à la version précédente : 2026-10 (+2.74% → +3.10%)
+- ✅ aucun problème détecté
 
 ### SHY — iShares 1-3 Year Treasury Bond
 - Source : yfinance · couverture 2002-08 → 2026-11 (292 mois)
-- ⚠️ SHY : 1 mois révisé(s) par rapport à la version précédente : 2026-10 (+0.62% → +0.92%)
+- ✅ aucun problème détecté
 
 ### SHV — iShares Short Treasury Bond
 - Source : yfinance · couverture 2007-02 → 2026-11 (238 mois)
-- ⚠️ SHV : 1 mois révisé(s) par rapport à la version précédente : 2026-10 (+0.11% → +0.38%)
+- ✅ aucun problème détecté
 
 ### BIL — SPDR Bloomberg 1-3 Month T-Bill
 - Source : yfinance · couverture 2007-06 → 2026-11 (234 mois)
-- ⚠️ BIL : 1 mois révisé(s) par rapport à la version précédente : 2026-10 (+0.07% → +0.35%)
+- ✅ aucun problème détecté
 
 ### TIP — iShares TIPS Bond
 - Source : yfinance · couverture 2004-01 → 2026-11 (275 mois)
@@ -119,19 +119,19 @@
 
 ### AGG — iShares Core U.S. Aggregate Bond
 - Source : yfinance · couverture 2003-10 → 2026-11 (278 mois)
-- ⚠️ AGG : 1 mois révisé(s) par rapport à la version précédente : 2026-10 (+1.93% → +2.29%)
+- ✅ aucun problème détecté
 
 ### BND — Vanguard Total Bond Market
 - Source : yfinance · couverture 2007-05 → 2026-11 (235 mois)
-- ⚠️ BND : 1 mois révisé(s) par rapport à la version précédente : 2026-10 (+2.01% → +2.37%)
+- ✅ aucun problème détecté
 
 ### LQD — iShares iBoxx $ Investment Grade Corporate Bond
 - Source : yfinance · couverture 2002-08 → 2026-11 (292 mois)
-- ⚠️ LQD : 1 mois révisé(s) par rapport à la version précédente : 2026-10 (+2.05% → +2.49%)
+- ✅ aucun problème détecté
 
 ### HYG — iShares iBoxx $ High Yield Corporate Bond
 - Source : yfinance · couverture 2007-05 → 2026-11 (235 mois)
-- ⚠️ HYG : 1 mois révisé(s) par rapport à la version précédente : 2026-10 (+0.28% → +0.73%)
+- ✅ aucun problème détecté
 
 ### BWX — SPDR Bloomberg International Treasury Bond
 - Source : yfinance · couverture 2007-11 → 2026-11 (229 mois)
